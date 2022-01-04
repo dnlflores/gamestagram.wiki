@@ -2,21 +2,22 @@
 * Users can sign up, login, and log out.
 * Users can't use certain features (such as posts, following, commenting and liking) until they have a created account.
 * When users are logged in should be redirected to profile page with appropriate feeds.
+* There will be a Demo Login to show functionality of website
 
-# 2. Games
-* Logged in users can create, edit, and delete their own games
-* Logged out and logged in users can view games but logged out cannot create, edit or delete any game
-* Games can be commented on and liked
+# 2. Game images
+* Logged in users can create, edit, and delete their own game images
+* Logged out and logged in users can view games but logged out cannot create, edit or delete any game images
+* Game images can be commented on and liked
 
 # 3. Comments
-* Logged in users can create, edit and delete their own comments on a game
+* Logged in users can create, edit and delete their own comments on a game image
 * Logged out and logged in users can view comments but logged out users cannot create, edit or delete any comment
 
 # 4. Likes
-* Logged in users can create and edit/delete likes on games
+* Logged in users can create and edit/delete likes on game images
 * Logged out users cannot create or edit/delete likes
-* Both logged out and logged in users can view likes on games 
-* Likes can only be added once per user per game
+* Both logged out and logged in users can view likes on game images 
+* Likes can only be added once per user per game image
 
 # 5. Follows
 * Logged in users can follow and unfollow each other
