@@ -99,3 +99,21 @@
   * When I'm on the `/games/:gameId` or `/games` page: 
     * I can remove a like if I already had one on the game image
       * So if I change my mind about a game I can remove the like
+
+# Follows
+## Creating a follow
+* As a logged in user, I want to be able to follow other users
+  * When I'm on the `users/:id` page:
+    * I can follow the specific user
+      * So I can see related game images that user has interests in or has created
+## Viewing follows
+* As a logged in user, I want to be able to see how many users I am following and how many users others are following
+  * When I'm on the `users/:id` page: 
+    * I can view how many of users follow that user
+    * I can view how many users are my followers
+      * So I can see who is supporting me and how popular my page is
+## Deleting Follows 
+* As a logged in user, I want to be able to unfollow a user that I had previously followed
+  * When I'm on the `users/:id` page: 
+    * I can unfollow the specific user
+      * So I will no longer see that users game images if I am no longer interested in that user
