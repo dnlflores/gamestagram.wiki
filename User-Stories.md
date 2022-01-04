@@ -82,3 +82,20 @@
   * When I am on the `/games/:gameId` page:
     * I can delete the comment if I am the creator
       * Just in case I change my mind or I don't like the comment anymore
+
+# Likes
+## Creating Likes
+* As a logged in user, I want to be able to like game images
+  * When I'm on the `/games/:gameId` or `/games` page: 
+    * I can like game images
+      * So I can let others know that I am interested in the game
+## Viewing Likes
+* As a logged in or logged out user, I want to be able to view the amount of likes on a game image
+  * When I'm on the `/games/:gameId` page: 
+    * I can view the numeric integer amount of likes that are on a specific game image
+      * So I can determine if I want to play the game
+## Deleting Likes
+* As a logged in user, I want to be able to remove likes I have made on a game image
+  * When I'm on the `/games/:gameId` or `/games` page: 
+    * I can remove a like if I already had one on the game image
+      * So if I change my mind about a game I can remove the like
