@@ -32,11 +32,15 @@
 # Game Images
 ## Create Game Image
 * As a logged in user I wanna be able to create a game image
-  * When I am on the `games/new` page:
+  * When I am on the `/games/new` page:
      * I can create a game with an image and description
          * So I can share my favorite game with my friends
 
 ## Edit Game Image
+* As a logged in user I wanna be able to edit the game image and/or description
+  * When I am on the `/game/:gameId/edit` page:
+    * I can update the content of the game
+       * Just in case I made an errors or new information comes out about the game
 
 ## View Game Image
 
