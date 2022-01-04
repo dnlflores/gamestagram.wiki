@@ -38,10 +38,22 @@
 
 ## Edit Game Image
 * As a logged in user I wanna be able to edit the game image and/or description
-  * When I am on the `/game/:gameId/edit` page:
+  * When I am on the `/games/:gameId/edit` page:
     * I can update the content of the game
-       * Just in case I made an errors or new information comes out about the game
+       * Just in case I made an error or new information comes out about the game
 
 ## View Game Image
+* As a logged in or logged out user, I want to be able to view a selection of recent games
+  * When I am on the `/games/` page:
+    * I can view a list of game images
+      * So that I can view and interact with other people's recent games
+* As a logged in or logged out user I want to be able to view a specific game and its associated comments and likes
+  * When I am on the `/games/:gameId` page:
+    * I can view the description and image of the game as well as the comments and amount of likes
+      * So I can develop an opinion on the game I am viewing
 
 ## Delete Game Image
+* As a logged in user, I want to be able to delete a specific game I created
+  * When I am on the `/games/` or `/games/:gameId` page:
+    * I can delete the game if I am the creator
+      * Just in case I change my mind or I don't like the game anymore
