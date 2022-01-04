@@ -8,6 +8,7 @@
 * Logged in users can create, edit, and delete their own game images
 * Logged out and logged in users can view games but logged out cannot create, edit or delete any game images
 * Game images can be commented on and liked
+* The creator of the image can add a caption to the image, which acts as a brief description
 
 # 3. Comments
 * Logged in users can create, edit and delete their own comments on a game image
