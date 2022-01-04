@@ -57,3 +57,28 @@
   * When I am on the `/games/` or `/games/:gameId` page:
     * I can delete the game if I am the creator
       * Just in case I change my mind or I don't like the game anymore
+
+# Comments
+## Create Comments
+* As a logged in user I wanna be able to create a comment on a game
+  * When I am on the `/games/:gameId` page:
+     * I can create a comment
+         * So I can share my thoughts about the game
+
+## Edit Comments
+* As a logged in user I wanna be able to edit a comment
+  * When I am on the `/games/:gameId` page:
+    * I can click a button to update the content of the comment
+       * Just in case I made an error or have more to say
+
+## View Comments
+* As a logged in or logged out user, I want to be able to view a selection of recent comments
+  * When I am on the `/games/:gameId` page:
+    * I can view a list of comments
+      * So that I can view and interact with other people's recent opinions on a game
+
+## Delete Comments
+* As a logged in user, I want to be able to delete a specific comment I created
+  * When I am on the `/games/:gameId` page:
+    * I can delete the comment if I am the creator
+      * Just in case I change my mind or I don't like the comment anymore
