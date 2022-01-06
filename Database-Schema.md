@@ -55,4 +55,4 @@
 * `follower_id` references `users` table
 * `user_id` references `users` table
 
-![database schema image](https://res.cloudinary.com/blvckmagic/image/upload/v1641340680/Gamestagram/Gamestagram_1_jm3hl4.png)
+![database schema image] (https://github.com/dnlflores/aa_group_gamestagram/blob/main/resources/database_schema.png)
