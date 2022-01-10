@@ -1,7 +1,7 @@
 # User Stories
 ## Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/users/register` page:
+  * When I'm on the `/register` page:
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
        * So that I can seamlessly access the site's functionality
@@ -10,7 +10,7 @@
        * So that I can try again without needing to refill forms I entered valid data into.
 ## Log in
 * As an unregistered/unauthorized user, I want to be able to log in to the website via a log-in form.
-   * When I'm on the `/users/login` page:
+   * When I'm on the `/login` page:
       * I would like to be able to enter my email and password on a clearly laid out form.
       * I would like the website to log me in upon successful completion of the log-in form.
         * So that I can seamlessly access the site's functionality
@@ -21,7 +21,7 @@
 ## Demo User
 * As an unregistered/unauthorized user, I would like an easy-to-find and clear button on the `/users/login` page to allow me to 
   visit the site as a guest without manually signing up or logging in.
-   * When I'm on the `/users/login` page:
+   * When I'm on the `/login` page:
       * I can click on a Demo User button to log me in and allow me access as a normal user.
         * So that I can test the site's features and functionality without needing to stop and enter credentials.
 ## Log Out
