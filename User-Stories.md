@@ -117,3 +117,28 @@
   * When I'm on the `users/:id` page: 
     * I can unfollow the specific user
       * So I will no longer see that users game images if I am no longer interested in that user
+
+# Chirps
+## Create Chirps
+* As a logged in user I wanna be able to create a chirp on a game
+  * When I am on the `/games/:gameId` page:
+     * I can create a chirp
+         * So I can share my thoughts about the game
+
+## Edit Chirps
+* As a logged in user I wanna be able to edit a chirp
+  * When I am on the `/games/:gameId` page:
+    * I can click a button to update the content of the chirp
+       * Just in case I made a mistake or have more to say
+
+## View Chirps
+* As a logged in or logged out user, I want to be able to view a selection of recent chirps
+  * When I am on the `/games/:gameId` page:
+    * I can view a list of chirps
+      * So that I can view and interact with other people's recent opinions on a game
+
+## Delete Chirps
+* As a logged in user, I want to be able to delete a specific chirp I created
+  * When I am on the `/games/:gameId` page:
+    * I can delete the chirp if I created it
+      * In case I don't want anyone to see the chirp anymore
